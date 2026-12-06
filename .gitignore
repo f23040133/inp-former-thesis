@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.onnx
+*.tar
+*.tar.xz
+*.zip
+data/
+datasets/
+saved_results/
+runs/
+.DS_Store
